@@ -1,0 +1,142 @@
+================================================================
+Running Instructions for Full-Stack Development Projects
+================================================================
+
+Ensure you have Node.js and MongoDB installed on your system before running these projects. For projects requiring MongoDB, make sure the MongoDB server (`mongod`) is running in the background.
+
+----------------------------------------------------------------
+1. Ex1_GradeCalculator (Static HTML/CSS/JS)
+----------------------------------------------------------------
+This is a static web application that calculates grades.
+
+Steps to Run:
+1. Open File Explorer.
+2. Navigate to: d:\semester 6\Full-Stack-Development\Ex1_GradeCalculator
+3. Double-click on `StudGradeCal.html` to open it in your default web browser.
+
+----------------------------------------------------------------
+2. Ex2_MernStud (MERN Stack: React + Express + MongoDB)
+----------------------------------------------------------------
+This is a full-stack MERN application. You need to run both the Backend and Frontend servers simultaneously in separate terminals.
+
+Prerequisite: Make sure your local MongoDB server is running.
+
+Step A: Run the Backend
+1. Open a new terminal.
+2. Navigate to the backend directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex2_MernStud\Backend"
+3. Install dependencies:
+   npm install
+4. Start the backend server:
+   node server.js
+   (You should see "MongoDB Connected" and "Server running on port 5000")
+
+Step B: Run the React Frontend
+1. Open a second new terminal.
+2. Navigate to the frontend directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex2_MernStud\Frontend"
+3. Install dependencies:
+   npm install
+4. Start the React development server:
+   npm start
+5. The app will open in your browser, or you can go to:
+   http://localhost:3000
+
+----------------------------------------------------------------
+3. Ex3_HospitalServer (Express.js)
+----------------------------------------------------------------
+This is a Node/Express backend that calculates a hospital bill.
+
+Steps to Run:
+1. Open a new terminal.
+2. Navigate to the project directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex3_HospitalServer"
+3. Start the server (dependencies may be built-in, but run 'npm install' if it fails):
+   node server.js
+4. Open your web browser and go to:
+   http://localhost:3003
+
+----------------------------------------------------------------
+4. Ex4_LibraryManagement (Express.js)
+----------------------------------------------------------------
+This is a Node/Express application that stores data in a JSON file.
+
+Steps to Run:
+1. Open a new terminal.
+2. Navigate to the project directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex4_LibraryManagement"
+3. Install dependencies:
+   npm install
+4. Start the server:
+   node server.js
+5. Open your web browser and go to:
+   http://localhost:3004
+
+----------------------------------------------------------------
+5. Ex5_ReactCounterCDN (Static React via CDN)
+----------------------------------------------------------------
+This is a single-file React component built using CDN links.
+
+Steps to Run:
+1. Open File Explorer.
+2. Navigate to: d:\semester 6\Full-Stack-Development\Ex5_ReactCounterCDN
+3. Double-click on `counter.html` to open it in your default web browser.
+
+----------------------------------------------------------------
+6. Ex6_bmi-calculator (React App built with Vite)
+----------------------------------------------------------------
+This is a standalone React application for calculating BMI.
+
+Steps to Run:
+1. Open a new terminal.
+2. Navigate to the project directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex6_bmi-calculator"
+3. Install dependencies:
+   npm install
+4. Start the Vite development server:
+   npm run dev
+5. Open your web browser and go to the link provided (usually):
+   http://localhost:5173
+
+----------------------------------------------------------------
+7. Ex7_employee-app (Full-Stack React App)
+----------------------------------------------------------------
+This is a full-stack application built with React and Express, storing data in a local JSON file.
+
+Step A: Run the Backend
+1. Open a new terminal.
+2. Navigate to the backend directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex7_employee-app\server"
+3. Install dependencies:
+   npm install
+4. Start the backend server:
+   node server.js
+   (You should see "Server running on port 5000")
+
+Step B: Run the React Frontend
+1. Open a second new terminal.
+2. Navigate to the frontend directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex7_employee-app\client"
+3. Install dependencies:
+   npm install
+4. Start the Vite development server:
+   npm run dev
+5. Open your web browser and go to the link provided (usually):
+   http://localhost:5173
+
+----------------------------------------------------------------
+8. Ex8_user-auth-app (Express.js + MongoDB)
+----------------------------------------------------------------
+This is a user authentication app that requires MongoDB to store users.
+
+Steps to Run:
+1. Make sure your local MongoDB server is running.
+2. Open a new terminal.
+3. Navigate to the project directory:
+   cd "d:\semester 6\Full-Stack-Development\Ex8_user-auth-app"
+4. Install dependencies:
+   npm install
+5. Start the server:
+   node server.js
+6. Open your web browser and go to:
+   http://localhost:3008
