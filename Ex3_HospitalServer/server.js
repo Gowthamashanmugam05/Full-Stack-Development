@@ -47,6 +47,6 @@ http.createServer((req, res) => {
     res.end("Page not found");
   }
 
-}).listen(3003, () => {
-  console.log("Server running at http://localhost:3003");
+}).listen(3000, () => {
+  console.log("Server running at http://localhost:3000");
 });

@@ -2,30 +2,21 @@
 <html>  
 <head>  
     <title>Student Grade Calculator</title>  
-    <link rel="stylesheet" href="style.css">  
+    <link rel="stylesheet" href="StudGradeStyle.css">  
 </head>  
 <body>  
- 
+
 <div class="card">  
-    <h2>Student Grade Calculator</h2>  
- 
-    <label>Student Name</label>  
-    <input type="text" id="name">  
- 
-    <label>Maths</label>  
-    <input type="number" id="m1">  
- 
-    <label>Science</label>  
-    <input type="number" id="m2">  
- 
-    <label>English</label>  
-    <input type="number" id="m3">  
- 
+    <h2>    Student Grade Calculator</h2>  
+
+    <input type="text" id="name" placeholder="Student Name">  
+    <input type="number" id="m1" placeholder="Maths" min="0" max="100">  
+    <input type="number" id="m2" placeholder="Science" min="0" max="100">  
+    <input type="number" id="m3" placeholder="English" min="0" max="100">  
     <button onclick="calculate()">Calculate</button>  
- 
+
     <div class="result" id="result"></div>  
 </div>  
- 
 <script src="script.js"></script>  
 </body>  
-</html>
+</html>  

@@ -1,0 +1,95 @@
+================================================================
+Full-Stack Development Projects: Running Instructions
+================================================================
+
+PREREQUISITES:
+- Node.js installed.
+- MongoDB installed and running (`mongod`).
+- All dependencies installed (`npm install` run in respective folders).
+
+----------------------------------------------------------------
+1. Ex1_GradeCalculator (Static HTML/CSS/JS)
+----------------------------------------------------------------
+- Description: Calculates student grades based on average and individual marks.
+- To Run:
+  1. Navigate to: d:\semester 6\Full-Stack-Development\Ex1_GradeCalculator
+  2. Open `StudGradeCal.html` in any web browser.
+
+----------------------------------------------------------------
+2. Ex2_MernStud (MERN Stack: React + Express + MongoDB)
+----------------------------------------------------------------
+- To Run:
+  1. Backend: Open terminal in `Ex2_MernStud\Backend`, run `node server.js`. (Port 5000)
+  2. Frontend: Open terminal in `Ex2_MernStud\Frontend`, run `npm start`. (Port 3000)
+  3. URL: http://localhost:3000
+
+----------------------------------------------------------------
+3. Ex3_HospitalServer (Node.js Core Modules)
+----------------------------------------------------------------
+- To Run:
+  1. Open terminal in `Ex3_HospitalServer`, run `node server.js`. (Port 3000)
+  2. URL: http://localhost:3000
+
+----------------------------------------------------------------
+4. Ex4_LibraryManagement (Express.js + JSON Storage)
+----------------------------------------------------------------
+- To Run:
+  1. Open terminal in `Ex4_LibraryManagement`, run `node server.js`. (Port 3000)
+  2. URL: http://localhost:3000 (Form), http://localhost:3000/display (View Data)
+
+----------------------------------------------------------------
+5. Ex5_ReactCounterCDN (React via CDN)
+----------------------------------------------------------------
+- To Run:
+  1. Navigate to: d:\semester 6\Full-Stack-Development\Ex5_ReactCounterCDN
+  2. Open `counter.html` in any web browser.
+
+----------------------------------------------------------------
+6. Ex6_bmi-calculator (React via Vite)
+----------------------------------------------------------------
+- To Run:
+  1. Open terminal in `Ex6_bmi-calculator`, run `npm run dev`.
+  2. URL: http://localhost:5173
+
+----------------------------------------------------------------
+7. Ex7_employee-app (React + Node + JSON storage)
+----------------------------------------------------------------
+- To Run:
+  1. Backend: Open terminal in `Ex7_employee-app\server`, run `node server.js`. (Port 5000)
+  2. Frontend: Open terminal in `Ex7_employee-app\client`, run `npm run dev`.
+  3. URL: http://localhost:5173
+
+----------------------------------------------------------------
+8. Ex8_user-auth-app (Node.js + MongoDB)
+----------------------------------------------------------------
+- To Run:
+  1. Open terminal in `Ex8_user-auth-app`, run `node server.js`. (Port 3000)
+  2. URL: http://localhost:3000
+
+----------------------------------------------------------------
+9. Ex9_CRUD (Node.js + MongoDB CRUD)
+----------------------------------------------------------------
+- To Run:
+  1. Open terminal in `Ex9_CRUD`, run `node server.js`. (Port 3000)
+  2. URL: http://localhost:3000 (Add Event), http://localhost:3000/events (View Data)
+
+----------------------------------------------------------------
+10. Ex10_MiniInstagramMERN (MERN Feed App)
+----------------------------------------------------------------
+- To Run:
+  1. Backend: Open terminal in `Ex10_MiniInstagramMERN\server`, run `node server.js`. (Port 5000)
+  2. Frontend: Open terminal in `Ex10_MiniInstagramMERN\client`, run `npm start`. (Port 3000)
+  3. URL: http://localhost:3000
+
+----------------------------------------------------------------
+11. Ex11_jio-cinema-clone (MERN OTT App)
+----------------------------------------------------------------
+- To Run:
+  1. Backend: Open terminal in `Ex11_jio-cinema-clone\server`, run `node server.js`. (Port 5000)
+  2. Frontend: Open terminal in `Ex11_jio-cinema-clone\client`, run `npm start`. (Port 3000)
+  3. URL: http://localhost:3000
+
+----------------------------------------------------------------
+NOTES:
+- Port 3000 is used by multiple Node.js projects (Ex 3, 4, 8, 9) and React apps (Ex 2, 10, 11). Run only one project using Port 3000 at a time.
+- All results and screenshots are available in the `Output_Results` folder.

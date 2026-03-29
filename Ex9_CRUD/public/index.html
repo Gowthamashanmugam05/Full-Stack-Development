@@ -1,0 +1,28 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+<title>Event Management</title>  
+<style>
+    body { font-family: sans-serif; padding: 20px; background: #f4f4f4; }
+    form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); max-width: 400px; }
+    h2 { color: #333; }
+    input { width: 100%; padding: 8px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+    button { background: #28a745; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #218838; }
+</style>
+</head>  
+<body>  
+<h2>Add Event</h2>  
+<form action="/addEvent" method="POST">  
+Event Name:  
+<input type="text" name="name"><br><br>  
+Date:  
+<input type="date" name="date"><br><br>  
+Location:  
+<input type="text" name="location"><br><br>  
+Organizer:  
+<input type="text" name="organizer"><br><br>  
+<button type="submit">Add Event</button>  
+</form>  
+</body>  
+</html>

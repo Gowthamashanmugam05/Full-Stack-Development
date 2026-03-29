@@ -85,6 +85,6 @@ app.get("/logout", (req, res) => {
 });
 
 // Server Start  
-app.listen(3008, () => {
-    console.log("Server running on http://localhost:3008");
+app.listen(3000, () => {  
+    console.log("Server running on http://localhost:3000");  
 });
